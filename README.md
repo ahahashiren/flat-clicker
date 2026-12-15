@@ -2,6 +2,7 @@
 
 一个使用纯 C（C11）与 Win32 API 编写的鼠标 / 键盘连点器。界面完全由 GDI 自绘：直角、无圆角、低对比度暖灰配色，不依赖 Qt、Electron 或其他界面库。
 
+[![Release](https://img.shields.io/github/v/release/ahahashiren/flat-clicker)](https://github.com/ahahashiren/flat-clicker/releases/latest)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![GitHub](https://img.shields.io/badge/GitHub-ahahashiren%2Fflat--clicker-181717?logo=github)](https://github.com/ahahashiren/flat-clicker)
 
@@ -11,6 +12,16 @@
 ![鼠标连点模式](docs/screenshot-mouse.png)
 
 ![键盘连点模式](docs/screenshot-keyboard.png)
+
+## 下载
+
+- **预编译版本（推荐）**：[Releases · 极速连点器 v1.0.0](https://github.com/ahahashiren/flat-clicker/releases/latest)
+  - 直接下载 Windows 64 位程序：[FlatClicker-v1.0.0-win64.exe](https://github.com/ahahashiren/flat-clicker/releases/download/v1.0.0/FlatClicker-v1.0.0-win64.exe)
+  - 下载后双击运行即可，无需安装；系统要求 Windows 10 / 11 64 位。
+  - Release 页面同时提供 `SHA256SUMS.txt`，可用于校验下载文件的完整性。
+- **自行编译**：克隆仓库后运行 `build.bat`，见[从源码构建](#从源码构建)。
+
+> 仓库本身不跟踪编译产物，可执行文件仅通过 GitHub Releases 分发。
 
 ## 功能
 
@@ -26,7 +37,7 @@
 
 ## 快速使用
 
-仓库不包含编译产物。请先按[构建](#从源码构建)一节生成 `dist\极速连点器.exe`，然后运行它。
+从 [Releases](https://github.com/ahahashiren/flat-clicker/releases/latest) 下载预编译版本，或按[构建](#从源码构建)一节生成 `dist\极速连点器.exe`，然后运行它。
 
 1. 在顶部选择 **鼠标连点** 或 **键盘连点**。
 2. 设置鼠标按键 / 按键序列和点击位置（键盘模式需先添加按键）。
